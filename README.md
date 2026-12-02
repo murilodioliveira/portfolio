@@ -1,2 +1,2 @@
-# portfolio
-This is my portifolio for projects and ideas
+# Portfolio
+This is my portifolio for projects and ideas of PLC, HMI and Industrial Networks.
